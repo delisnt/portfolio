@@ -1,13 +1,14 @@
 :root {
   color-scheme: dark;
 
-  --bg: #0f1115;
-  --text: #e9e5db;
-  --muted: #a39d92;
-  --link: #9db8e8;
-  --accent: #c8a96a;
-  --rule: #2a2f38;
-  --focus: #c8a96a;
+  --bg: #17130f;
+  --surface: #1f1913;
+  --text: #f4ecdf;
+  --muted: #c0b2a0;
+  --link: #f2c078;
+  --accent: #d98b5f;
+  --rule: #3a3127;
+  --focus: #f2c078;
 
   --font-display: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
   --font-body: "Segoe UI Variable", "Segoe UI", "Avenir Next", system-ui, sans-serif;
@@ -29,7 +30,10 @@ html {
 body {
   margin: 0;
   min-width: 0;
-  background: var(--bg);
+  background:
+    radial-gradient(circle at 82% 0%, rgba(217, 139, 95, .16), transparent 38%),
+    radial-gradient(circle at 8% 30%, rgba(242, 192, 120, .07), transparent 32%),
+    var(--bg);
   color: var(--text);
   font-family: var(--font-body);
   font-size: 1rem;
@@ -165,6 +169,15 @@ h2 {
   line-height: 1.1;
 }
 
+h2::after {
+  content: "";
+  display: block;
+  width: 2.5rem;
+  height: 2px;
+  margin-top: .8rem;
+  background: var(--accent);
+}
+
 h3 {
   margin: 0;
   font-size: clamp(1.25rem, 2vw, 1.55rem);
@@ -173,8 +186,10 @@ h3 {
 
 .hero {
   max-width: 54rem;
-  padding-block: clamp(4rem, 9vw, 7rem);
+  padding: clamp(3rem, 7vw, 5rem);
   border-bottom: 1px solid var(--rule);
+  border-left: 3px solid var(--accent);
+  background: linear-gradient(135deg, rgba(217, 139, 95, .10), transparent 55%), var(--surface);
 }
 
 .lead {
@@ -189,13 +204,15 @@ h3 {
   padding: .7rem 1.1rem;
   border: 1px solid var(--accent);
   border-radius: 2px;
-  color: var(--text);
+  background: var(--accent);
+  color: var(--bg);
   text-decoration: none;
   touch-action: manipulation;
 }
 
 .button:hover {
-  background: var(--accent);
+  background: var(--link);
+  border-color: var(--link);
   color: var(--bg);
 }
 
