@@ -236,9 +236,7 @@ section > p {
 }
 
 .progetto-in-evidenza {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(14rem, 20rem);
-  gap: clamp(1.5rem, 4vw, 3rem);
+  max-width: 58rem;
   min-width: 0;
   margin-bottom: 2rem;
   padding: 1.5rem;
@@ -274,24 +272,6 @@ section > p {
   display: flex;
   flex-wrap: wrap;
   gap: 1.25rem;
-}
-
-.progetto-immagine {
-  width: 100%;
-  max-width: 20rem;
-  min-width: 0;
-  margin: 0;
-  justify-self: end;
-  background: var(--accent);
-}
-
-.progetto-immagine img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border: 4px solid var(--accent);
-  filter: grayscale(1) contrast(1.35);
-  mix-blend-mode: multiply;
 }
 
 .progetti {
@@ -373,16 +353,6 @@ section > p {
 
 .footer-inner p {
   margin: 0;
-}
-
-@media (max-width: 54rem) {
-  .progetto-in-evidenza {
-    grid-template-columns: 1fr;
-  }
-
-  .progetto-immagine {
-    justify-self: start;
-  }
 }
 
 @media (max-width: 48rem) {
