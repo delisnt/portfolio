@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#17130f">
   <title>Portfolio di sviluppo</title>
-  <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="style.css?v=14">
 </head>
 <body>
   <a class="skip-link" href="#contenuto">Vai al contenuto</a>
@@ -25,73 +25,72 @@
 
   <main id="contenuto" tabindex="-1">
     <header class="hero" aria-labelledby="titolo-principale">
-      <h1 id="titolo-principale">Creo esperienze digitali</h1>
-      <p class="lead">Sviluppatore di applicazioni web, strumenti interattivi e interfacce curate. Qui vedi progetti reali, non placeholder.</p>
+      <h1 id="titolo-principale">Sviluppo applicazioni web</h1>
+      <p class="lead">Sviluppatore web. Costruisco applicazioni e interfacce in <span translate="no">React</span>, <span translate="no">TypeScript</span> e <span translate="no">CSS</span>.</p>
       <a class="button" href="#progetti">Vedi progetti</a>
     </header>
 
     <section id="progetti" aria-labelledby="titolo-progetti">
       <h2 id="titolo-progetti">Progetti</h2>
-      <ul class="progetti">
-        <li class="progetto">
-          <h3 translate="no">todo-app</h3>
-          <div class="progetto-dettagli">
-            <p>App <span translate="no">React</span> + <span translate="no">TypeScript</span> con priorità, scadenze, filtri, paginazione e <span translate="no">Pomodoro</span>. Progetto separato dal sito portfolio.</p>
-            <p class="stack" translate="no">React, TypeScript, Pomodoro</p>
-            <p><a href="https://github.com/delisnt/todo-app" aria-label="Repo GitHub di todo-app">Apri repository su <span translate="no">GitHub</span></a></p>
-          </div>
-        </li>
 
+      <article class="progetto-in-evidenza">
+        <div class="progetto-copy">
+          <h3 translate="no">todo-app</h3>
+          <p>App per organizzare attività con priorità, scadenze, filtri e timer <span translate="no">Pomodoro</span>. Disponibile anche offline.</p>
+          <p>Include account, sincronizzazione, notifiche di scadenza e backup <span translate="no">JSON</span>.</p>
+          <p class="stack" translate="no">React, TypeScript, PostgreSQL</p>
+          <p class="progetto-azioni">
+            <a href="https://github.com/delisnt/todo-app" aria-label="Apri repository GitHub di todo-app">Apri repository</a>
+            <a href="https://todo-app-delisnt.netlify.app/" aria-label="Apri l'app todo-app">Apri app</a>
+          </p>
+        </div>
+        <figure class="progetto-immagine">
+          <img src="assets/todo-app-pomodoro.png" width="370" height="620" loading="lazy" decoding="async" alt="Timer Pomodoro e statistiche dell'app todo-app">
+        </figure>
+      </article>
+
+      <ul class="progetti">
         <li class="progetto">
           <h3 translate="no">moviedb</h3>
           <div class="progetto-dettagli">
-            <p>App film con API <span translate="no">OMDb</span> e <span translate="no">React Router</span> per ricerca e navigazione.</p>
-            <p class="stack" translate="no">JavaScript, React, OMDb API</p>
-            <p><a href="https://github.com/delisnt/moviedb" aria-label="Repo GitHub di moviedb">Apri repository su <span translate="no">GitHub</span></a></p>
+            <p>Ricerca film tramite API <span translate="no">OMDb</span>, con routing tra le viste.</p>
+            <p class="stack" translate="no">React, React Router, OMDb API</p>
+            <p><a href="https://github.com/delisnt/moviedb" aria-label="Apri repository GitHub di moviedb">Apri repository</a></p>
           </div>
         </li>
 
         <li class="progetto">
           <h3 translate="no">pokeapi</h3>
           <div class="progetto-dettagli">
-            <p>App <span translate="no">Pokémon</span> della prima generazione con filtri.</p>
-            <p class="stack" translate="no">JavaScript, PokeAPI, UI</p>
-            <p><a href="https://github.com/delisnt/pokeapi" aria-label="Repo GitHub di pokeapi">Apri repository su <span translate="no">GitHub</span></a></p>
-          </div>
-        </li>
-
-        <li class="progetto">
-          <h3 translate="no">pro-css</h3>
-          <div class="progetto-dettagli">
-            <p>Progetto <span translate="no">CSS</span> per esercitarsi su layout, selettori e dettagli visuali.</p>
-            <p class="stack" translate="no">HTML, CSS, Layout</p>
-            <p><a href="https://github.com/delisnt/pro-css" aria-label="Repo GitHub di pro-css">Apri repository su <span translate="no">GitHub</span></a></p>
-          </div>
-        </li>
-
-        <li class="progetto">
-          <h3 translate="no">carousel-demo</h3>
-          <div class="progetto-dettagli">
-            <p>Demo UI in <span translate="no">TypeScript</span> per un carousel.</p>
-            <p class="stack" translate="no">TypeScript, UI, Componenti</p>
-            <p><a href="https://github.com/delisnt/carousel-demo" aria-label="Repo GitHub di carousel-demo">Apri repository su <span translate="no">GitHub</span></a></p>
-          </div>
-        </li>
-
-        <li class="progetto">
-          <h3 translate="no">nextjs-project</h3>
-          <div class="progetto-dettagli">
-            <p>Progetto <span translate="no">Next.js</span> + <span translate="no">TypeScript</span>, utile per praticare framework e routing.</p>
-            <p class="stack" translate="no">Next.js, TypeScript, Routing</p>
-            <p><a href="https://github.com/delisnt/nextjs-project" aria-label="Repo GitHub di nextjs-project">Apri repository su <span translate="no">GitHub</span></a></p>
+            <p>Prima generazione <span translate="no">Pokémon</span> con ricerca e filtri.</p>
+            <p class="stack" translate="no">JavaScript, PokeAPI, DOM</p>
+            <p><a href="https://github.com/delisnt/pokeapi" aria-label="Apri repository GitHub di pokeapi">Apri repository</a></p>
           </div>
         </li>
       </ul>
+
+      <div class="altri">
+        <h3>Altri progetti</h3>
+        <ul class="altri-progetti">
+          <li>
+            <a href="https://github.com/delisnt/pro-css" aria-label="Apri repository GitHub di pro-css">pro-css</a>
+            <span class="stack" translate="no">HTML, CSS</span>
+          </li>
+          <li>
+            <a href="https://github.com/delisnt/carousel-demo" aria-label="Apri repository GitHub di carousel-demo">carousel-demo</a>
+            <span class="stack" translate="no">TypeScript, UI</span>
+          </li>
+          <li>
+            <a href="https://github.com/delisnt/nextjs-project" aria-label="Apri repository GitHub di nextjs-project">nextjs-project</a>
+            <span class="stack" translate="no">Next.js, TypeScript</span>
+          </li>
+        </ul>
+      </div>
     </section>
 
     <section id="chi-sono" aria-labelledby="titolo-chi-sono">
       <h2 id="titolo-chi-sono">Chi sono</h2>
-      <p>Sviluppatore con esperienza in <span translate="no">React</span>, <span translate="no">TypeScript</span>, <span translate="no">Next.js</span>, <span translate="no">JavaScript</span> e <span translate="no">CSS</span>. I progetti mostrati vengono da <span translate="no">GitHub</span>; videogiochi e film restano riferimenti personali, senza limitare il portfolio a quelli.</p>
+      <p>Sviluppatore web. Lavoro con <span translate="no">React</span>, <span translate="no">TypeScript</span>, <span translate="no">Next.js</span> e <span translate="no">CSS</span>, con attenzione a interfacce chiare e accessibili. Fuori dal codice mi interessano videogiochi e film.</p>
     </section>
 
     <section id="contatti" aria-labelledby="titolo-contatti">
@@ -106,6 +105,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=12"></script>
+  <script src="script.js?v=14"></script>
 </body>
 </html>
